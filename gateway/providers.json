@@ -1,0 +1,10 @@
+[
+  {"name": "claude-sonnet", "model": "anthropic/claude-sonnet-5-6", "key": "ANTHROPIC_API_KEY", "fallbacks": ["deepseek-pro", "gemini-flash"]},
+  {"name": "claude-opus", "model": "anthropic/claude-opus-5-6", "key": "ANTHROPIC_API_KEY", "fallbacks": ["claude-sonnet", "deepseek-pro"]},
+  {"name": "claude-haiku", "model": "anthropic/claude-haiku-5-5", "key": "ANTHROPIC_API_KEY", "fallbacks": ["gemini-flash-lite", "deepseek-flash"]},
+  {"name": "deepseek-pro", "model": "deepseek/deepseek-v4-pro", "key": "DEEPSEEK_API_KEY", "fallbacks": ["claude-sonnet", "gemini-flash"]},
+  {"name": "deepseek-flash", "model": "deepseek/deepseek-flash", "key": "DEEPSEEK_API_KEY", "fallbacks": ["gemini-flash-lite"]},
+  {"name": "gemini-flash", "model": "gemini/gemini-3.8-flash", "key": "GEMINI_API_KEY", "fallbacks": ["deepseek-flash", "claude-haiku"]},
+  {"name": "gemini-flash-lite", "model": "gemini/gemini-3.5-flash-lite", "key": "GEMINI_API_KEY", "fallbacks": ["deepseek-flash"]},
+  {"name": "openrouter-free", "model": "openrouter/REPLACE_ME:free", "key": "OPENROUTER_API_KEY", "fallbacks": ["gemini-flash"]}
+]

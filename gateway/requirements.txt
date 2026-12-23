@@ -1,0 +1,2 @@
+# Pinned on purpose. LiteLLM had bad releases and security fixes in 2026: read its advisories before changing this.
+litellm[proxy]==1.113.7
