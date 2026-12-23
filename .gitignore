@@ -1,6 +1,16 @@
 .env
 .env.*
+!.env.example
 *.key
 *.pem
 .DS_Store
 node_modules/
+.venv/
+__pycache__/
+output/
+targets/
+opencode.json
+gateway/tools.done
+gateway/tools.json
+gateway/config.generated.json
+gateway/master.key
